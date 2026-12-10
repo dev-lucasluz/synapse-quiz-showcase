@@ -17,7 +17,7 @@
   <img alt="Código privado" src="https://img.shields.io/badge/c%C3%B3digo-privado-red">
 </p>
 
-![Quiz diário do Synapse Quiz](img/quiz.jpg)
+![Quiz diário do Synapse Quiz](img/quiz.png)
 
 > Este repositório é só uma vitrine do projeto. O código-fonte é privado.
 
@@ -27,20 +27,21 @@ O Synapse Quiz ajuda estudantes de medicina, do 1º período à preparação par
 
 ## Em números
 
-- **Mais de 1.600 questões** com gabarito comentado, em **16 disciplinas** do ciclo básico ao clínico.
-- **250 questões com imagem:** fotos clínicas, radiografias, lâminas, peças anatômicas, gráficos e obras de arte.
-- **Toda questão nova cita a fonte** (livro-texto ou diretriz) que embasa a resposta e passou por revisão antes de entrar no app.
+- **Mais de 5.200 questões** com gabarito comentado, em **40 disciplinas** (1º ao 8º período + preparação para o Internato).
+- **Mais de 1.000 questões com imagem:** fotos clínicas, radiografias, lâminas, peças anatômicas, ECGs e diagramas didáticos.
+- **Prova oficial ENAMED 2026 (INEP):** 197 questões oficiais (aplicação regular + reaplicação), comentadas, classificadas por disciplina e com filtro dedicado.
+- **Todas as questões citam a fonte** (livro-texto, diretriz oficial ou prova do INEP) que embasa a resposta.
 
 ## Principais recursos
 
 - **Repetição espaçada (SRS):** algoritmo baseado no SM-2. O acerto aumenta o intervalo de revisão e o erro faz a questão voltar no dia seguinte.
-- **Quiz diário e por disciplina,** com casos clínicos e questões com imagem.
-- **Simulados cronometrados** no estilo ENARE e residência, com histórico de tentativas e pontuação.
+- **Quiz diário, por disciplina e por subtema:** busca rápida por disciplina ou subtema, agrupamento por período, filtro *Só questões com imagem* e filtro dedicado **ENAMED 2026 Oficial**.
+- **Simulados cronometrados** por período, disciplina, subtema ou só ENAMED 2026, com histórico de tentativas e pontuação.
 - **Ranking de estudantes:** pódio, pontos por acerto e constância, e filtros por faculdade e período.
 - **Caderno de erros e favoritos**, **anotações por questão** e **riscar alternativas**.
 - **Reportar erro de gabarito** em cada questão, com painel de administração para tratar os reportes.
-- **Perfil do estudante** com crachá digital, faculdade e avatar.
-- **Conta completa:** cadastro com verificação de e-mail, recuperação de senha e indicação de amigos.
+- **Perfil do estudante** com seleção de *Minhas disciplinas*, crachá digital, faculdade e avatar.
+- **Lembretes diários via Web Push**, cadastro com verificação de e-mail, recuperação de senha e indicação de amigos.
 - **PWA:** instalável no computador e no celular, com tema claro e escuro.
 
 | Painel de estudos | Simulado |
@@ -64,7 +65,7 @@ O Synapse Quiz ajuda estudantes de medicina, do 1º período à preparação par
 
 ## Sobre o conteúdo
 
-As questões são elaboradas com IA e revisadas com base em livros-texto e diretrizes. Cada questão tem um botão para reportar erros. As imagens clínicas vêm de acervos de licença livre (Wikimedia Commons, CDC e outros), com os autores listados na página de créditos do app.
+O banco combina questões oficiais públicas (como o ENAMED 2026 do INEP) e questões elaboradas com IA baseadas em livros-texto e diretrizes médicas atuais. Cada questão tem um botão para reportar erros. As imagens clínicas vêm de acervos de licença livre (Wikimedia Commons, CDC, provas oficiais do INEP) ou diagramas didáticos próprios, com os autores listados na página de créditos do app.
 
 ## Licença
 
