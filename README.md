@@ -36,9 +36,10 @@ O Synapse Quiz ajuda estudantes de medicina, do 1º período à preparação par
 
 - **Repetição espaçada (SRS):** algoritmo baseado no SM-2. O acerto aumenta o intervalo de revisão e o erro faz a questão voltar no dia seguinte.
 - **Quiz diário, por disciplina e por subtema:** busca rápida por disciplina ou subtema, agrupamento por período, filtro *Só questões com imagem* e filtro dedicado **ENAMED 2026 Oficial**.
-- **Simulados cronometrados** por período, disciplina, subtema ou só ENAMED 2026, com histórico de tentativas e pontuação.
+- **Simulados cronometrados** por período, disciplina, subtema ou só ENAMED 2026, com histórico de tentativas, pontuação e **atalhos de teclado** (`A`–`D` / `1`–`4`, setas e `F` para marcar revisão).
+- **Estatísticas e diagnóstico de pontos fracos:** evolução semanal, badges de prioridade (*Crítico* / *Atenção*), botão de 1 clique para treinar pontos fracos e **exportação em CSV**.
 - **Ranking de estudantes:** pódio, pontos por acerto e constância, e filtros por faculdade e período.
-- **Caderno de erros e favoritos**, **anotações por questão** e **riscar alternativas**.
+- **Caderno de erros e favoritos**, **anotações por questão**, **riscar alternativas** e **atalhos de teclado** no quiz (`A`–`D` / `1`–`4`, `F` favoritar, `N` anotações, `→`/`Enter` próxima).
 - **Reportar erro de gabarito** em cada questão, com painel de administração para tratar os reportes.
 - **Perfil do estudante** com seleção de *Minhas disciplinas*, crachá digital, faculdade e avatar.
 - **Lembretes diários via Web Push**, cadastro com verificação de e-mail, recuperação de senha e indicação de amigos.
@@ -61,6 +62,7 @@ O Synapse Quiz ajuda estudantes de medicina, do 1º período à preparação par
 | Banco de dados | Prisma 6 com Turso (libSQL) |
 | Autenticação | Cookie HTTP-only com JWT e senhas com hash |
 | E-mail | Nodemailer |
+| Qualidade & CI | Testes unitários (`node:test` + `tsx`), TypeScript strict e GitHub Actions |
 | Deploy | Vercel |
 
 ## Sobre o conteúdo
