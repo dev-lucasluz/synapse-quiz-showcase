@@ -65,6 +65,12 @@ O Synapse Quiz ajuda estudantes de medicina, do 1º período à preparação par
 | Qualidade & CI | Testes unitários (`node:test` + `tsx`), TypeScript strict e GitHub Actions |
 | Deploy | Vercel |
 
+## Performance (PageSpeed Insights)
+
+Pontuação **100 / 100 / 100 / 100** em Performance, Acessibilidade, Boas Práticas e SEO (Mobile e Desktop):
+
+![PageSpeed Insights 100/100/100/100](img/pagespeed.png)
+
 ## Sobre o conteúdo
 
 O banco combina questões oficiais públicas (como o ENAMED 2026 do INEP) e questões elaboradas com IA baseadas em livros-texto e diretrizes médicas atuais. Cada questão tem um botão para reportar erros. As imagens clínicas vêm de acervos de licença livre (Wikimedia Commons, CDC, provas oficiais do INEP) ou diagramas didáticos próprios, com os autores listados na página de créditos do app.
