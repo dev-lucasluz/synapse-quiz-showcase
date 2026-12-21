@@ -27,13 +27,15 @@ O Synapse Quiz ajuda estudantes de medicina, do 1º período à preparação par
 
 ## Em números
 
-- **Mais de 5.200 questões** com gabarito comentado, em **40 disciplinas** (1º ao 8º período + preparação para o Internato).
+- **Mais de 5.500 questões** com gabarito comentado, em **40 disciplinas** (1º ao 8º período + preparação para o Internato).
 - **Mais de 1.000 questões com imagem:** fotos clínicas, radiografias, lâminas, peças anatômicas, ECGs e diagramas didáticos.
 - **Prova oficial ENAMED 2026 (INEP):** 197 questões oficiais (aplicação regular + reaplicação), comentadas, classificadas por disciplina e com filtro dedicado.
 - **Todas as questões citam a fonte** (livro-texto, diretriz oficial ou prova do INEP) que embasa a resposta.
 
 ## Principais recursos
 
+- **Gerador de questões por PDF com IA:** envie slides de aula, apostilas ou artigos médicos em PDF (leitura local no navegador via `pdfjs-dist`) e gere baterias de questões inéditas e comentadas no estilo prova em segundos.
+- **Sequência diária gamificada:** desafio diário mínimo (5 questões/dia) com progressão visual em 6 níveis (*Em repouso → Mestre da Sinapse*).
 - **Repetição espaçada (SRS):** algoritmo baseado no SM-2. O acerto aumenta o intervalo de revisão e o erro faz a questão voltar no dia seguinte.
 - **Quiz diário, por disciplina e por subtema:** busca rápida por disciplina ou subtema, agrupamento por período, filtro *Só questões com imagem* e filtro dedicado **ENAMED 2026 Oficial**.
 - **Simulados cronometrados** por período, disciplina, subtema ou só ENAMED 2026, com histórico de tentativas, pontuação e **atalhos de teclado** (`A`–`D` / `1`–`4`, setas e `F` para marcar revisão).
@@ -43,7 +45,7 @@ O Synapse Quiz ajuda estudantes de medicina, do 1º período à preparação par
 - **Reportar erro de gabarito** em cada questão, com painel de administração para tratar os reportes.
 - **Perfil do estudante** com seleção de *Minhas disciplinas*, crachá digital, faculdade e avatar.
 - **Lembretes diários via Web Push**, cadastro com verificação de e-mail, recuperação de senha e indicação de amigos.
-- **PWA:** instalável no computador e no celular, com tema claro e escuro.
+- **PWA, SEO, AEO & GEO:** instalável no iOS, Android e desktop, tema claro/escuro editorial, `FAQPage` JSON-LD e `llms.txt` / `llms-full.txt` para motores de IA.
 
 | Painel de estudos | Simulado |
 |---|---|
