@@ -27,8 +27,8 @@ O Synapse Quiz ajuda estudantes de medicina, do 1º período à preparação par
 
 ## Em números
 
-- **Mais de 9.850 questões** com gabarito comentado, em **40 disciplinas** (1º ao 8º período + preparação para o Internato).
-- **Mais de 1.730 questões com imagem** *(incluindo 900+ fotos e exames reais)*: fotos clínicas, radiografias, tomografias, ressonâncias, ultrassonografias, endoscopias, lâminas, peças anatômicas, ECGs e diagramas didáticos.
+- **Mais de 9.880 questões** com gabarito comentado, em **40 disciplinas** (1º ao 8º período + preparação para o Internato).
+- **Mais de 1.750 questões com imagem** *(incluindo 920+ fotos e exames reais)*: fotos clínicas, radiografias, tomografias, ressonâncias, ultrassonografias, endoscopias, lâminas, peças anatômicas, ECGs e diagramas didáticos.
 - **Prova oficial ENAMED 2026 (INEP):** 197 questões oficiais (aplicação regular + reaplicação), comentadas, classificadas por disciplina e com filtro dedicado.
 - **Todas as questões citam a fonte** (livro-texto, diretriz oficial ou prova do INEP) que embasa a resposta.
 
